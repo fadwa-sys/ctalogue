@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalogue de Formation Betterways 2026 - Intégral</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --primary: #0f172a; /* Bleu Nuit */
+            --accent: #b4975a;  /* Or Mat */
+            --secondary: #1e293b;
+            --light-bg: #f8fafc;
+            --white: #ffffff;
+            --text-main: #334155;
+            --text-light: #64748b;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { background-color: #f1f5f9; font-family: 'Inter', sans-serif; color: var(--text-main); }
+
+        /* Conteneur pour impression / PDF */
+        .page {
+            width: 210mm;
+            min-height: 297mm;
+            padding: 20mm;
+            margin: 20px auto;
+            background: white;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            page-break-after: always;
+        }
+
+        /* En-tête et Pied de page */
+        header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eee; padding-bottom: 10px; margin-bottom: 30px; }
+        .logo-text { font-family: 'Montserrat', sans-serif; font-weight: 700; color: var(--primary); letter-spacing: 2px; }
+        .logo-text span { color: var(--accent); }
+
+        footer { position: absolute; bottom: 15mm; left: 20mm; right: 20mm; border-top: 1px solid #eee; padding-top: 10px; display: flex; justify-content: space-between; font-size: 10px; color: var(--text-light); }
+        .page-number { font-weight: 700; color: var(--primary); }
+
+        /* Styles de contenu */
+        h1 { font-family: 'Montserrat', sans-serif; font-size: 42px; color: var(--primary); text-transform: uppercase; line-height: 1.1; margin-bottom: 20px; }
+        h2 { font-family: 'Montserrat', sans-serif; font-size: 24px; color: var(--primary); border-left: 5px solid var(--accent); padding-left: 15px; margin: 30px 0 20px; text-transform: uppercase; }
+        h3 { font-family: 'Montserrat', sans-serif; font-size: 18px; color: var(--accent); margin-bottom: 15px; border-bottom: 1px solid #f0f0f0; padding-bottom: 5px; }
+
+        p { margin-bottom: 15px; line-height: 1.6; font-size: 14px; text-align: justify; }
+        ul { margin-bottom: 20px; list-style: none; }
+        ul li { margin-bottom: 8px; padding-left: 25px; position: relative; font-size: 13.5px; }
+        ul li::before { content: "\f058"; font-family: "Font Awesome 6 Free"; font-weight: 900; position: absolute; left: 0; color: var(--accent); }
+
+        .image-box { width: 100%; border-radius: 4px; overflow: hidden; margin: 20px 0; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+        .image-box img { width: 100%; height: auto; display: block; filter: contrast(1.05); }
+
+        /* Page de couverture spécifique */
+        .cover { background: var(--primary); color: white; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+        .cover h1 { color: white; font-size: 55px; margin: 40px 0; letter-spacing: -1px; }
+        .cover .subtitle { color: var(--accent); font-size: 22px; letter-spacing: 5px; text-transform: uppercase; font-weight: 300; }
+        .cover-bottom { position: absolute; bottom: 40px; border-top: 1px solid var(--accent); width: 80%; padding-top: 20px; }
+
+        /* Tableaux */
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        th { background: var(--primary); color: white; padding: 12px; text-align: left; font-size: 13px; font-family: 'Montserrat'; }
+        td { padding: 10px; border-bottom: 1px solid #eee; font-size: 12px; vertical-align: top; }
+        tr:nth-child(even) { background: #fafafa; }
+
+        /* Grilles */
+        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+
+        @media print {
+            body { background: none; }
+            .page { margin: 0; box-shadow: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- PAGE 1: COUVERTURE -->
+    <div class="page cover">
+        <div class="subtitle">Betterways Strategic Learning</div>
+        <h1>CATALOGUE<br>DE FORMATION</h1>
+        <div style="width: 80px; height: 3px; background: var(--accent); margin-bottom: 40px;"></div>
+        <div style="font-size: 20px; font-weight: 300; letter-spacing: 2px;">FORMATION • CONSEIL • DIGITAL • COACHING</div>
+        <div style="margin-top: 30px; font-size: 16px; opacity: 0.8;">Édition Spéciale - Version Janvier 2026</div>
+        
+        <div class="image-box" style="width: 80%; margin-top: 40px; border: 2px solid var(--accent); padding: 5px;">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=1000" alt="[Immeuble moderne en verre représentant la solidité de l'entreprise]">
+        </div>
+
+        <div class="cover-bottom">
+            <p style="text-align: center; color: white; font-style: italic;">"For Better Days"</p>
+        </div>
+    </div>
+
+    <!-- PAGE 2: INTRODUCTION -->
+    <div class="page">
+        <header>
+            <div class="logo-text">BETTER<span>WAYS</span></div>
+            <div class="tagline">Catalogue de Formation 2026</div>
+        </header>
+        
+        <h2>INTRODUCTION</h2>
+        <div class="grid-2">
+            <div>
+                <p>Betterways est une entreprise marocaine de premier plan qui offre des services d’accompagnement stratégique autour de l’amélioration continue. Nous nous appuyons sur quatre leviers fondamentaux : <strong>Digital, Formation, Conseil et Coaching</strong>.</p>
+                <p>Nos experts interviennent au Maroc et partout en Afrique, proposant des solutions flexibles en présentiel comme à distance.</p>
+                <p>Ce document se concentre exclusivement sur notre <strong>Pôle Formation</strong>, conçu pour transformer vos compétences en avantages compétitifs.</p>
+                
+                <h3 style="margin-top: 20px;">Nos 4 Pôles d'Excellence</h3>
+                <ul>
+                    <li><strong>Betterways Formation :</strong> Développement des talents.</li>
+                    <li><strong>Betterways Conseil :</strong> Optimisation organisationnelle.</li>
+                    <li><strong>Betterways Digital :</strong> Solutions tech et IA.</li>
+                    <li><strong>Betterways Coaching :</strong> Accompagnement individuel.</li>
+                </ul>
+            </div>
+            <div>
+                <div class="image-box">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=600" alt="[Bureaux modernes et épurés de haut standing]">
+                </div>
+            </div>
+        </div>
+
+        <footer style="bottom: 10mm;">
+            <span>www.betterways.ma | contact@betterways.ma</span>
+            <span class="page-number">02</span>
+        </footer>
+    </div>
+
+    <!-- PAGE 3: DOMAINES 1 À 5 -->
+    <div class="page">
+        <header><div class="logo-text">BETTER<span>WAYS</span></div></header>
+        <h2>NOS DOMAINES DE FORMATION (I)</h2>
+        
+        <div class="grid-2">
+            <div>
+                <h3>1. Management & Ressources Humaines</h3>
+                <ul>
+                    <li>Management de Projets (PMP, Prince2, Agile)</li>
+                    <li>Management d’entreprises et stratégie</li>
+                    <li>Gestion des RH et Capital Humain</li>
+                    <li>Management de l'Innovation</li>
+                </ul>
+
+                <h3>2. Leadership & Conduite du Changement</h3>
+                <ul>
+                    <li>Leadership et management stratégique</li>
+                    <li>Accompagnement au changement</li>
+                    <li>Gestion des risques et conformité</li>
+                    <li>Management opérationnel des équipes</li>
+                    <li>Poste de Manager-Coach</li>
+                </ul>
+
+                <h3>3. New Ways of Working (Agilité)</h3>
+                <ul>
+                    <li>Méthodes Agiles (Scrum, SAFe, Kanban)</li>
+                    <li>Lean Management & Excellence Opérationnelle</li>
+                    <li>Acculturation digitale en entreprise</li>
+                </ul>
+            </div>
+            <div>
+                <h3>4. Bureautique & Cloud</h3>
+                <ul>
+                    <li>Outils collaboratifs (Teams, Slack)</li>
+                    <li>Maîtrise de la Suite Office (Excel expert)</li>
+                    <li>Solutions Cloud Business</li>
+                </ul>
+
+                <h3>5. Transformation Digitale</h3>
+                <ul>
+                    <li>Techniques en Digital et Marketing</li>
+                    <li>Stratégie de transformation numérique</li>
+                    <li>Implémentation de progiciels et ERP</li>
+                </ul>
+
+                <div class="image-box">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=500" alt="[Consultant présentant une stratégie sur écran]">
+                </div>
+            </div>
+        </div>
+        <footer><span>Expertise certifiée & Innovation</span><span class="page-number">03</span></footer>
+    </div>
+
+    <!-- PAGE 4: DOMAINES 6 À 10 -->
+    <div class="page">
+        <header><div class="logo-text">BETTER<span>WAYS</span></div></header>
+        <h2>NOS DOMAINES DE FORMATION (II)</h2>
+
+        <div class="grid-2">
+            <div>
+                <h3>6. Intelligence Artificielle (IA)</h3>
+                <ul>
+                    <li>IA Générative pour le Business</li>
+                    <li>Prompt Engineering pour cadres</li>
+                    <li>Data Analytics & Algorithmes</li>
+                </ul>
+
+                <h3>7. Métiers Sectoriels (Banque & Assurance)</h3>
+                <ul>
+                    <li>Métiers Bancaires (Crédit, Risque, Compliance)</li>
+                    <li>Métiers de l'Assurance (IARD, Vie, Réassurance)</li>
+                </ul>
+
+                <h3>8. Conception & Modélisation (CAO)</h3>
+                <ul>
+                    <li>Modélisation industrielle 2D/3D</li>
+                    <li>CATIA, AutoCAD, SolidWorks</li>
+                    <li>BIM et Architecture technique</li>
+                </ul>
+            </div>
+            <div>
+                <h3>9. Automobile & Aéronautique</h3>
+                <ul>
+                    <li>Normes qualité sectorielles (IATF, AS)</li>
+                    <li>Processus industriels avancés</li>
+                    <li>Maintenance prédictive</li>
+                </ul>
+
+                <h3>10. Communication & Marketing</h3>
+                <ul>
+                    <li>Communication Interne et RH</li>
+                    <li>Communication Externe & RP</li>
+                    <li>Marketing Digital & Social Media</li>
+                </ul>
+
+                <div class="image-box">
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=500" alt="[Ingénieur utilisant des outils de modélisation]">
+                </div>
+            </div>
+        </div>
+        <footer><span>Développement des compétences techniques</span><span class="page-number">04</span></footer>
+    </div>
+
+    <!-- PAGE 5: DOMAINES 11 À 14 -->
+    <div class="page">
+        <header><div class="logo-text">BETTER<span>WAYS</span></div></header>
+        <h2>NOS DOMAINES DE FORMATION (III)</h2>
+
+        <div class="grid-2">
+            <div>
+                <h3>11. Audiovisuel & Montage</h3>
+                <ul>
+                    <li>Techniques de montage vidéo pro</li>
+                    <li>Storytelling et Motion Design</li>
+                </ul>
+
+                <h3>12. Développement Personnel (Soft Skills)</h3>
+                <ul>
+                    <li>Connaissance et Estime de soi</li>
+                    <li>PNL et Analyse Transactionnelle</li>
+                    <li>Gestion du temps, du stress et des émotions</li>
+                    <li>Communication non-violente (CNV)</li>
+                    <li>Gestion des conflits et médiation</li>
+                </ul>
+            </div>
+            <div>
+                <h3>13. Ingénierie Pédagogique</h3>
+                <ul>
+                    <li>Formation des Formateurs (Train the Trainer)</li>
+                    <li>Accompagnement GPEC, Reskilling & Upskilling</li>
+                    <li>Conception de Digital Learning / E-learning</li>
+                </ul>
+
+                <h3>14. Team Building & Cohésion</h3>
+                <ul>
+                    <li>Événements de cohésion sur-mesure</li>
+                    <li>Ateliers d'intelligence collective</li>
+                    <li>Séminaires de motivation</li>
+                </ul>
+
+                <div class="image-box">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=500" alt="[Équipe collaborative en atelier de team building]">
+                </div>
+            </div>
+        </div>
+        <footer><span>L'humain au cœur de la performance</span><span class="page-number">05</span></footer>
+    </div>
+
+    <!-- PAGE 6: LA MÉTHODOLOGIE BETTERWAYS -->
+    <div class="page">
+        <header><div class="logo-text">BETTER<span>WAYS</span></div></header>
+        <h2>NOTRE MÉTHODOLOGIE EN 10 POINTS</h2>
+
+        <div style="column-count: 2; column-gap: 40px; margin-top: 20px;">
+            <p><strong>1. Réseau d’experts :</strong> Des formateurs nationaux et internationaux hautement qualifiés.</p>
+            <p><strong>2. Large catalogue :</strong> Une offre diversifiée couvrant les besoins actuels et futurs.</p>
+            <p><strong>3. Flexibilité :</strong> Formations en présentiel, distanciel ou Blended-Learning.</p>
+            <p><strong>4. Interactivité :</strong> Utilisation de méthodes actives, Serious Games et mises en situation.</p>
+            <p><strong>5. Employabilité :</strong> Programmes axés sur le Reskilling et l'Upskilling pour le futur.</p>
+            <p><strong>6. Certification :</strong> Des parcours co-construits pour garantir la validation des acquis.</p>
+            <p><strong>7. Mesure d'impact :</strong> Évaluation systématique à chaud et à froid des compétences.</p>
+            <p><strong>8. Veille technologique :</strong> Mise à jour constante sur les tendances mondiales.</p>
+            <p><strong>9. Coaching intégré :</strong> Support individuel possible pour lever les freins post-formation.</p>
+            <p><strong>10. Pragmatique :</strong> Formation orientée terrain avec des solutions directement applicables.</p>
+        </div>
+
+        <div class="image-box" style="height: 300px;">
+            <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&q=80&w=1200" alt="[Réunion professionnelle symbolisant l'échange d'expertise]">
+        </div>
+        <footer><span>L'engagement qualité Betterways</span><span class="page-number">06</span></footer>
+    </div>
+
+    <!-- PAGE 7: PROCESSUS QUALITÉ -->
+    <div class="page">
+        <header><div class="logo-text">BETTER<span>WAYS</span></div></header>
+        <h2>NOTRE PROCESSUS D’INGÉNIERIE</h2>
+
+        <p>Pour chaque projet de formation, Betterways suit un processus rigoureux en 3 étapes clés assurant un retour sur investissement optimal :</p>
+        
+        <table style="margin-top: 20px;">
+            <tr>
+                <th width="30%">1. CONCEPTION</th>
+                <th width="35%">2. DÉPLOIEMENT</th>
+                <th width="35%">3. ÉVALUATION</th>
+            </tr>
+            <tr>
+                <td>
+                    <ul>
+                        <li>Audit des besoins</li>
+                        <li>Ingénierie pédagogique</li>
+                        <li>Création de supports sur-mesure</li>
+                    </ul>
+                </td>
+                <td>
+                    <ul>
+                        <li>Logistique optimisée</li>
+                        <li>Animation dynamique</li>
+                        <li>Mises en situation réelles</li>
+                    </ul>
+                </td>
+                <td>
+                    <ul>
+                        <li>Évaluation à chaud</li>
+                        <li>Entretiens de suivi</li>
+                        <li>Rapport de recommandations</li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+
+        <div class="grid-2" style="margin-top: 40px;">
+            <div class="image-box"><img src="https://images.unsplash.com/photo-1454165833767-027ffea9e77b?auto=format&fit=crop&q=80&w=500" alt="[Planification stratégique]"></div>
+            <div class="image-box"><img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&q=80&w=500" alt="[Session de formation interactive]"></div>
+        </div>
+
+        <footer><span>Rigueur pédagogique & Résultats</span><span class="page-number">07</span></footer>
+    </div>
+
+    <!-- PAGE 8: FORMATS D'INTERVENTION -->
+    <div class="page">
+        <header><div class="logo-text">BETTER<span>WAYS</span></div></header>
+        <h2>FORMATS D'INTERVENTION</h2>
+
+        <div style="background: var(--light-bg); padding: 30px; border-radius: 8px; margin-bottom: 30px;">
+            <h3>Formation Inter-Entreprises</h3>
+            <p>La formule idéale pour former vos collaborateurs avec un programme standardisé, favorisant l'échange entre professionnels de différents secteurs à coût maîtrisé.</p>
+        </div>
+
+        <div style="background: var(--primary); color: white; padding: 30px; border-radius: 8px; margin-bottom: 30px;">
+            <h3 style="color: var(--accent);">Formation Intra-Entreprise</h3>
+            <p style="color: white;">Organisée sur votre site ou à distance, cette formule est 100% adaptée à votre contexte, vos enjeux spécifiques et votre culture d'entreprise.</p>
+        </div>
+
+        <div style="background: var(--light-bg); padding: 30px; border-radius: 8px;">
+            <h3>Ingénierie de Formation</h3>
+            <p>Accompagnement global : identification des besoins stratégiques, cadrage des plans de développement de compétences et évaluation de l'impact business.</p>
+        </div>
+
+        <div class="image-box" style="margin-top: 40px;">
+            <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&q=80&w=1200" alt="[Équipe en réunion de travail stratégique]">
+        </div>
+
+        <footer><span>Des solutions adaptées à chaque organisation</span><span class="page-number">08</span></footer>
+    </div>
+
+    <!-- PAGE 9: CONTACT FINAL -->
+    <div class="page cover" style="background: var(--white); color: var(--primary);">
+        <h1 style="color: var(--primary);">CONTACTEZ-NOUS</h1>
+        <p style="text-align: center; font-size: 18px; margin-bottom: 50px;">Discutons ensemble de vos projets de développement de compétences.</p>
+        
+        <div style="display: grid; grid-template-columns: 1fr; gap: 30px; text-align: left; width: 60%;">
+            <div style="display: flex; align-items: center; gap: 20px; font-size: 18px; border-bottom: 1px solid #eee; padding-bottom: 15px;">
+                <i class="fa-solid fa-envelope" style="color: var(--accent);"></i>
+                <span>contact@betterways.ma</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 20px; font-size: 18px; border-bottom: 1px solid #eee; padding-bottom: 15px;">
+                <i class="fa-solid fa-phone" style="color: var(--accent);"></i>
+                <span>+(212) 7 07 17 19 80</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 20px; font-size: 18px; border-bottom: 1px solid #eee; padding-bottom: 15px;">
+                <i class="fa-brands fa-linkedin" style="color: var(--accent);"></i>
+                <span>Betterways Maroc</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 20px; font-size: 18px; border-bottom: 1px solid #eee; padding-bottom: 15px;">
+                <i class="fa-solid fa-location-dot" style="color: var(--accent);"></i>
+                <span>Casablanca - Maroc</span>
+            </div>
+        </div>
+
+        <div style="margin-top: 60px; text-align: center;">
+            <div style="font-family: 'Montserrat'; font-weight: 700; font-size: 24px; color: var(--primary);">BETTER<span style="color: var(--accent);">WAYS</span></div>
+            <p style="font-size: 12px; color: var(--text-light); margin-top: 10px;">Votre partenaire pour l'excellence et la transformation.</p>
+        </div>
+
+        <footer style="background: var(--primary); color: white; bottom: 0; left: 0; right: 0; padding: 15px 20mm;">
+            <span>© 2026 Betterways Strategic Learning. Tous droits réservés.</span>
+            <span class="page-number" style="color: var(--accent);">www.betterways.ma</span>
+        </footer>
+    </div>
+
+</body>
+</html>
